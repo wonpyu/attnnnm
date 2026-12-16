@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updated": "2026-12-16T04:01:05.953Z",
+  "updated": "2026-12-16T05:01:02.789Z",
   "count": 300,
   "artists": [
     {
@@ -105,10 +105,10 @@
       "rank": 8,
       "movement": "-1",
       "artist": "Justice",
-      "points": 2228,
+      "points": 2227,
       "appleMusic": 958,
       "spotify": 292,
-      "itunes": 600,
+      "itunes": 598,
       "youtube": 78,
       "shazam": 201,
       "deezer": 99,
@@ -148,7 +148,7 @@
       "movement": "-2",
       "artist": "Mariah Carey",
       "points": 2032,
-      "appleMusic": 633,
+      "appleMusic": 632,
       "spotify": 685,
       "itunes": 331,
       "youtube": 173,
@@ -176,7 +176,7 @@
       "movement": "+1",
       "artist": "Tame Impala",
       "points": 1863,
-      "appleMusic": 692,
+      "appleMusic": 691,
       "spotify": 361,
       "itunes": 358,
       "youtube": 135,
@@ -192,7 +192,7 @@
       "points": 1722,
       "appleMusic": 696,
       "spotify": 732,
-      "itunes": 189,
+      "itunes": 188,
       "youtube": 1,
       "shazam": 15,
       "deezer": 89,
@@ -201,7 +201,7 @@
     },
     {
       "rank": 15,
-      "movement": "+1",
+      "movement": "=",
       "artist": "BTS",
       "points": 1718,
       "appleMusic": 575,
@@ -215,9 +215,9 @@
     },
     {
       "rank": 16,
-      "movement": "-1",
+      "movement": "=",
       "artist": "Olivia Dean",
-      "points": 1645,
+      "points": 1646,
       "appleMusic": 977,
       "spotify": 462,
       "itunes": 138,
@@ -369,7 +369,7 @@
     },
     {
       "rank": 27,
-      "movement": "+1",
+      "movement": "+2",
       "artist": "Tate McRae",
       "points": 1027,
       "appleMusic": 450,
@@ -425,7 +425,7 @@
     },
     {
       "rank": 31,
-      "movement": "-2",
+      "movement": "-3",
       "artist": "BLOK3",
       "points": 970,
       "appleMusic": 318,
@@ -439,10 +439,10 @@
     },
     {
       "rank": 32,
-      "movement": "+1",
+      "movement": "+2",
       "artist": "Dua Lipa",
-      "points": 913,
-      "appleMusic": 269,
+      "points": 912,
+      "appleMusic": 268,
       "spotify": 378,
       "itunes": 102,
       "youtube": 95,
@@ -467,7 +467,7 @@
     },
     {
       "rank": 34,
-      "movement": "=",
+      "movement": "-1",
       "artist": "Miyagi",
       "points": 868,
       "appleMusic": 696,
@@ -509,7 +509,7 @@
     },
     {
       "rank": 37,
-      "movement": "+2",
+      "movement": "+1",
       "artist": "Bruno Mars",
       "points": 814,
       "appleMusic": 283,
@@ -523,7 +523,7 @@
     },
     {
       "rank": 38,
-      "movement": "+5",
+      "movement": "+6",
       "artist": "Noah Kahan",
       "points": 794,
       "appleMusic": 390,
@@ -537,7 +537,7 @@
     },
     {
       "rank": 39,
-      "movement": "+9",
+      "movement": "+10",
       "artist": "sombr",
       "points": 789,
       "appleMusic": 161,
@@ -551,9 +551,9 @@
     },
     {
       "rank": 40,
-      "movement": "-2",
+      "movement": "-1",
       "artist": "HUGEL",
-      "points": 783,
+      "points": 782,
       "appleMusic": 201,
       "spotify": 136,
       "itunes": 142,
@@ -593,10 +593,10 @@
     },
     {
       "rank": 43,
-      "movement": "+10",
+      "movement": "+9",
       "artist": "Rihanna",
-      "points": 743,
-      "appleMusic": 294,
+      "points": 744,
+      "appleMusic": 295,
       "spotify": 339,
       "itunes": 73,
       "youtube": 20,
@@ -607,7 +607,7 @@
     },
     {
       "rank": 44,
-      "movement": "-3",
+      "movement": "-4",
       "artist": "Shakira",
       "points": 739,
       "appleMusic": 94,
@@ -623,7 +623,7 @@
       "rank": 45,
       "movement": "+1",
       "artist": "Lana Del Rey",
-      "points": 732,
+      "points": 733,
       "appleMusic": 432,
       "spotify": 177,
       "itunes": 64,
@@ -649,7 +649,7 @@
     },
     {
       "rank": 47,
-      "movement": "+2",
+      "movement": "+1",
       "artist": "Katy Perry",
       "points": 728,
       "appleMusic": 156,
@@ -677,12 +677,12 @@
     },
     {
       "rank": 49,
-      "movement": "-9",
+      "movement": "-8",
       "artist": "Michael Jackson",
       "points": 713,
       "appleMusic": 211,
       "spotify": 275,
-      "itunes": 128,
+      "itunes": 127,
       "youtube": 57,
       "shazam": 1,
       "deezer": 42,
@@ -691,12 +691,12 @@
     },
     {
       "rank": 50,
-      "movement": "+10",
+      "movement": "+11",
       "artist": "LINKIN PARK",
-      "points": 712,
+      "points": 713,
       "appleMusic": 318,
       "spotify": 263,
-      "itunes": 58,
+      "itunes": 59,
       "youtube": 36,
       "shazam": 1,
       "deezer": 35,
@@ -719,7 +719,7 @@
     },
     {
       "rank": 52,
-      "movement": "-8",
+      "movement": "-9",
       "artist": "J. Cole",
       "points": 689,
       "appleMusic": 586,
@@ -817,7 +817,7 @@
     },
     {
       "rank": 59,
-      "movement": "+6",
+      "movement": "+5",
       "artist": "Quevedo",
       "points": 619,
       "appleMusic": 222,
@@ -847,7 +847,7 @@
       "rank": 61,
       "movement": "+5",
       "artist": "Billie Eilish",
-      "points": 606,
+      "points": 605,
       "appleMusic": 418,
       "spotify": 156,
       "itunes": 20,
@@ -859,12 +859,12 @@
     },
     {
       "rank": 62,
-      "movement": "-10",
+      "movement": "-9",
       "artist": "Dean Martin",
-      "points": 598,
+      "points": 599,
       "appleMusic": 169,
       "spotify": 356,
-      "itunes": 38,
+      "itunes": 39,
       "youtube": 0,
       "shazam": 1,
       "deezer": 33,
@@ -873,7 +873,7 @@
     },
     {
       "rank": 63,
-      "movement": "+1",
+      "movement": "+2",
       "artist": "Imael Angel",
       "points": 598,
       "appleMusic": 134,
@@ -901,7 +901,7 @@
     },
     {
       "rank": 65,
-      "movement": "+4",
+      "movement": "+3",
       "artist": "Neton Vega",
       "points": 582,
       "appleMusic": 172,
@@ -915,7 +915,7 @@
     },
     {
       "rank": 66,
-      "movement": "+2",
+      "movement": "+3",
       "artist": "Masicka",
       "points": 574,
       "appleMusic": 528,
@@ -957,7 +957,7 @@
     },
     {
       "rank": 69,
-      "movement": "-8",
+      "movement": "-9",
       "artist": "Elton John",
       "points": 554,
       "appleMusic": 232,
@@ -1015,8 +1015,8 @@
       "rank": 73,
       "movement": "-17",
       "artist": "Frank Sinatra",
-      "points": 522,
-      "appleMusic": 122,
+      "points": 521,
+      "appleMusic": 121,
       "spotify": 247,
       "itunes": 62,
       "youtube": 0,
@@ -1069,7 +1069,7 @@
     },
     {
       "rank": 77,
-      "movement": "+4",
+      "movement": "+5",
       "artist": "Icegergert",
       "points": 506,
       "appleMusic": 292,
@@ -1097,7 +1097,7 @@
     },
     {
       "rank": 79,
-      "movement": "+6",
+      "movement": "+7",
       "artist": "Arctic Monkeys",
       "points": 492,
       "appleMusic": 168,
@@ -1139,7 +1139,7 @@
     },
     {
       "rank": 82,
-      "movement": "+4",
+      "movement": "+3",
       "artist": "Feid",
       "points": 482,
       "appleMusic": 299,
@@ -1153,7 +1153,7 @@
     },
     {
       "rank": 83,
-      "movement": "-3",
+      "movement": "-4",
       "artist": "Mrs. GREEN APPLE",
       "points": 481,
       "appleMusic": 159,
@@ -1167,7 +1167,7 @@
     },
     {
       "rank": 84,
-      "movement": "-5",
+      "movement": "-4",
       "artist": "CODE KUNST",
       "points": 474,
       "appleMusic": 166,
@@ -1181,7 +1181,7 @@
     },
     {
       "rank": 85,
-      "movement": "+5",
+      "movement": "+4",
       "artist": "Lucho RK",
       "points": 465,
       "appleMusic": 174,
@@ -1209,7 +1209,7 @@
     },
     {
       "rank": 87,
-      "movement": "-4",
+      "movement": "-3",
       "artist": "Sai Abhyankkar",
       "points": 465,
       "appleMusic": 138,
@@ -1223,7 +1223,7 @@
     },
     {
       "rank": 88,
-      "movement": "-4",
+      "movement": "-7",
       "artist": "Grupo Frontera",
       "points": 462,
       "appleMusic": 97,
@@ -1251,7 +1251,7 @@
     },
     {
       "rank": 90,
-      "movement": "-1",
+      "movement": "-3",
       "artist": "ILLIT",
       "points": 451,
       "appleMusic": 138,
@@ -1265,7 +1265,7 @@
     },
     {
       "rank": 91,
-      "movement": "+1",
+      "movement": "-1",
       "artist": "周杰伦",
       "points": 446,
       "appleMusic": 446,
@@ -1279,7 +1279,7 @@
     },
     {
       "rank": 92,
-      "movement": "-5",
+      "movement": "=",
       "artist": "Kimo Sounds",
       "points": 442,
       "appleMusic": 26,
@@ -1307,7 +1307,7 @@
     },
     {
       "rank": 94,
-      "movement": "-12",
+      "movement": "-11",
       "artist": "Shakin' Stevens",
       "points": 436,
       "appleMusic": 98,
@@ -1349,7 +1349,7 @@
     },
     {
       "rank": 97,
-      "movement": "+10",
+      "movement": "+9",
       "artist": "The Neighbourhood",
       "points": 426,
       "appleMusic": 125,
@@ -1391,7 +1391,7 @@
     },
     {
       "rank": 100,
-      "movement": "-6",
+      "movement": "-5",
       "artist": "Adele",
       "points": 413,
       "appleMusic": 206,
@@ -1433,7 +1433,7 @@
     },
     {
       "rank": 103,
-      "movement": "+1",
+      "movement": "-1",
       "artist": "Burna Boy",
       "points": 401,
       "appleMusic": 236,
@@ -1447,7 +1447,7 @@
     },
     {
       "rank": 104,
-      "movement": "-9",
+      "movement": "-10",
       "artist": "Pritam",
       "points": 397,
       "appleMusic": 168,
@@ -1475,7 +1475,7 @@
     },
     {
       "rank": 106,
-      "movement": "=",
+      "movement": "+1",
       "artist": "Travis Scott",
       "points": 395,
       "appleMusic": 203,
@@ -1533,7 +1533,7 @@
       "rank": 110,
       "movement": "+7",
       "artist": "Fontaines D.C.",
-      "points": 382,
+      "points": 383,
       "appleMusic": 212,
       "spotify": 33,
       "itunes": 81,
@@ -1559,7 +1559,7 @@
     },
     {
       "rank": 112,
-      "movement": "+14",
+      "movement": "+17",
       "artist": "P!nk",
       "points": 378,
       "appleMusic": 44,
@@ -1573,12 +1573,12 @@
     },
     {
       "rank": 113,
-      "movement": "+5",
+      "movement": "+7",
       "artist": "Teddy Swims",
       "points": 374,
       "appleMusic": 37,
       "spotify": 109,
-      "itunes": 46,
+      "itunes": 47,
       "youtube": 118,
       "shazam": 37,
       "deezer": 27,
@@ -1615,7 +1615,7 @@
     },
     {
       "rank": 116,
-      "movement": "+8",
+      "movement": "+7",
       "artist": "Werenoi",
       "points": 366,
       "appleMusic": 197,
@@ -1629,7 +1629,7 @@
     },
     {
       "rank": 117,
-      "movement": "-15",
+      "movement": "-13",
       "artist": "Chris Rea",
       "points": 365,
       "appleMusic": 66,
@@ -1643,7 +1643,7 @@
     },
     {
       "rank": 118,
-      "movement": "+21",
+      "movement": "+20",
       "artist": "Season 25",
       "points": 364,
       "appleMusic": 110,
@@ -1657,7 +1657,7 @@
     },
     {
       "rank": 119,
-      "movement": "+12",
+      "movement": "+13",
       "artist": "陳奕迅",
       "points": 359,
       "appleMusic": 351,
@@ -1671,7 +1671,7 @@
     },
     {
       "rank": 120,
-      "movement": "=",
+      "movement": "-2",
       "artist": "El Bogueto",
       "points": 351,
       "appleMusic": 38,
@@ -1685,7 +1685,7 @@
     },
     {
       "rank": 121,
-      "movement": "+8",
+      "movement": "+6",
       "artist": "Shiva",
       "points": 349,
       "appleMusic": 128,
@@ -1699,7 +1699,7 @@
     },
     {
       "rank": 122,
-      "movement": "-1",
+      "movement": "+4",
       "artist": "Ultra Naté",
       "points": 348,
       "appleMusic": 133,
@@ -1713,7 +1713,7 @@
     },
     {
       "rank": 123,
-      "movement": "=",
+      "movement": "-1",
       "artist": "Aventura",
       "points": 347,
       "appleMusic": 33,
@@ -1741,7 +1741,7 @@
     },
     {
       "rank": 125,
-      "movement": "-3",
+      "movement": "-4",
       "artist": "M!LK",
       "points": 344,
       "appleMusic": 80,
@@ -1755,7 +1755,7 @@
     },
     {
       "rank": 126,
-      "movement": "+1",
+      "movement": "-1",
       "artist": "Cheema Y",
       "points": 344,
       "appleMusic": 278,
@@ -1769,7 +1769,7 @@
     },
     {
       "rank": 127,
-      "movement": "+9",
+      "movement": "+8",
       "artist": "Frank Ocean",
       "points": 344,
       "appleMusic": 217,
@@ -1783,7 +1783,7 @@
     },
     {
       "rank": 128,
-      "movement": "+7",
+      "movement": "+8",
       "artist": "L2B",
       "points": 343,
       "appleMusic": 219,
@@ -1825,7 +1825,7 @@
     },
     {
       "rank": 131,
-      "movement": "-6",
+      "movement": "-7",
       "artist": "Anirudh Ravichander",
       "points": 334,
       "appleMusic": 135,
@@ -1839,7 +1839,7 @@
     },
     {
       "rank": 132,
-      "movement": "+13",
+      "movement": "+10",
       "artist": "Morgan Wallen",
       "points": 331,
       "appleMusic": 187,
@@ -1853,7 +1853,7 @@
     },
     {
       "rank": 133,
-      "movement": "-1",
+      "movement": "-2",
       "artist": "Jul",
       "points": 331,
       "appleMusic": 188,
@@ -1867,7 +1867,7 @@
     },
     {
       "rank": 134,
-      "movement": "-1",
+      "movement": "=",
       "artist": "Gur Sidhu",
       "points": 329,
       "appleMusic": 292,
@@ -1895,7 +1895,7 @@
     },
     {
       "rank": 136,
-      "movement": "+1",
+      "movement": "-3",
       "artist": "Aya Nakamura",
       "points": 324,
       "appleMusic": 147,
@@ -1923,7 +1923,7 @@
     },
     {
       "rank": 138,
-      "movement": "+24",
+      "movement": "+23",
       "artist": "Night Skinny",
       "points": 323,
       "appleMusic": 166,
@@ -1951,7 +1951,7 @@
     },
     {
       "rank": 140,
-      "movement": "-26",
+      "movement": "-25",
       "artist": "The Ronettes",
       "points": 320,
       "appleMusic": 119,
@@ -1965,12 +1965,12 @@
     },
     {
       "rank": 141,
-      "movement": "+19",
+      "movement": "+16",
       "artist": "Fleetwood Mac",
       "points": 319,
       "appleMusic": 111,
       "spotify": 151,
-      "itunes": 45,
+      "itunes": 46,
       "youtube": 0,
       "shazam": 5,
       "deezer": 6,
@@ -1979,7 +1979,7 @@
     },
     {
       "rank": 142,
-      "movement": "-27",
+      "movement": "-26",
       "artist": "Paul McCartney",
       "points": 318,
       "appleMusic": 60,
@@ -2007,7 +2007,7 @@
     },
     {
       "rank": 144,
-      "movement": "+15",
+      "movement": "+14",
       "artist": "Maluma",
       "points": 313,
       "appleMusic": 65,
@@ -2049,7 +2049,7 @@
     },
     {
       "rank": 147,
-      "movement": "+22",
+      "movement": "+23",
       "artist": "Dave",
       "points": 311,
       "appleMusic": 218,
@@ -2091,7 +2091,7 @@
     },
     {
       "rank": 150,
-      "movement": "+15",
+      "movement": "+16",
       "artist": "MC Jvila",
       "points": 306,
       "appleMusic": 76,
@@ -2105,7 +2105,7 @@
     },
     {
       "rank": 151,
-      "movement": "-9",
+      "movement": "-6",
       "artist": "Daddy Yankee",
       "points": 306,
       "appleMusic": 40,
@@ -2161,7 +2161,7 @@
     },
     {
       "rank": 155,
-      "movement": "-4",
+      "movement": "-5",
       "artist": "周杰倫",
       "points": 295,
       "appleMusic": 293,
@@ -2175,7 +2175,7 @@
     },
     {
       "rank": 156,
-      "movement": "+2",
+      "movement": "-3",
       "artist": "Ayra Starr",
       "points": 295,
       "appleMusic": 154,
@@ -2231,7 +2231,7 @@
     },
     {
       "rank": 160,
-      "movement": "-26",
+      "movement": "-21",
       "artist": "The Pogues",
       "points": 286,
       "appleMusic": 70,
@@ -2287,7 +2287,21 @@
     },
     {
       "rank": 164,
-      "movement": "+26",
+      "movement": "+27",
+      "artist": "Sam Fender",
+      "points": 278,
+      "appleMusic": 69,
+      "spotify": 115,
+      "itunes": 38,
+      "youtube": 40,
+      "shazam": 10,
+      "deezer": 6,
+      "topCountry": "United Kingdom",
+      "entries": 24
+    },
+    {
+      "rank": 165,
+      "movement": "+25",
       "artist": "Future",
       "points": 278,
       "appleMusic": 221,
@@ -2298,20 +2312,6 @@
       "deezer": 0,
       "topCountry": "United States",
       "entries": 78
-    },
-    {
-      "rank": 165,
-      "movement": "+18",
-      "artist": "Sam Fender",
-      "points": 277,
-      "appleMusic": 69,
-      "spotify": 115,
-      "itunes": 37,
-      "youtube": 40,
-      "shazam": 10,
-      "deezer": 6,
-      "topCountry": "United Kingdom",
-      "entries": 24
     },
     {
       "rank": 166,
@@ -2329,7 +2329,7 @@
     },
     {
       "rank": 167,
-      "movement": "-51",
+      "movement": "-53",
       "artist": "Bing Crosby",
       "points": 276,
       "appleMusic": 93,
@@ -2357,7 +2357,7 @@
     },
     {
       "rank": 169,
-      "movement": "+20",
+      "movement": "+19",
       "artist": "Calin",
       "points": 274,
       "appleMusic": 100,
@@ -2413,7 +2413,7 @@
     },
     {
       "rank": 173,
-      "movement": "-16",
+      "movement": "-17",
       "artist": "MC 張天賦",
       "points": 271,
       "appleMusic": 215,
@@ -2427,7 +2427,7 @@
     },
     {
       "rank": 174,
-      "movement": "-13",
+      "movement": "-14",
       "artist": "Wisin",
       "points": 270,
       "appleMusic": 52,
@@ -2441,7 +2441,7 @@
     },
     {
       "rank": 175,
-      "movement": "-8",
+      "movement": "-6",
       "artist": "manifest",
       "points": 270,
       "appleMusic": 78,
@@ -2455,7 +2455,7 @@
     },
     {
       "rank": 176,
-      "movement": "+20",
+      "movement": "+18",
       "artist": "Malcolm Todd",
       "points": 270,
       "appleMusic": 39,
@@ -2469,7 +2469,7 @@
     },
     {
       "rank": 177,
-      "movement": "+15",
+      "movement": "+20",
       "artist": "The Killers",
       "points": 269,
       "appleMusic": 76,
@@ -2483,7 +2483,7 @@
     },
     {
       "rank": 178,
-      "movement": "+13",
+      "movement": "+11",
       "artist": "J Balvin",
       "points": 269,
       "appleMusic": 146,
@@ -2511,7 +2511,7 @@
     },
     {
       "rank": 180,
-      "movement": "+4",
+      "movement": "+3",
       "artist": "Ramy Sabry",
       "points": 268,
       "appleMusic": 98,
@@ -2553,7 +2553,7 @@
     },
     {
       "rank": 183,
-      "movement": "+5",
+      "movement": "+4",
       "artist": "ALKALINE",
       "points": 267,
       "appleMusic": 249,
@@ -2581,7 +2581,7 @@
     },
     {
       "rank": 185,
-      "movement": "-19",
+      "movement": "-26",
       "artist": "Yandel",
       "points": 266,
       "appleMusic": 68,
@@ -2595,7 +2595,7 @@
     },
     {
       "rank": 186,
-      "movement": "+7",
+      "movement": "+6",
       "artist": "Ovy On the Drums",
       "points": 266,
       "appleMusic": 101,
@@ -2609,7 +2609,7 @@
     },
     {
       "rank": 187,
-      "movement": "+13",
+      "movement": "+14",
       "artist": "Tainy",
       "points": 266,
       "appleMusic": 153,
@@ -2623,7 +2623,7 @@
     },
     {
       "rank": 188,
-      "movement": "+14",
+      "movement": "+15",
       "artist": "Kenshi Yonezu",
       "points": 265,
       "appleMusic": 54,
@@ -2637,7 +2637,7 @@
     },
     {
       "rank": 189,
-      "movement": "-33",
+      "movement": "-27",
       "artist": "Band Aid",
       "points": 265,
       "appleMusic": 68,
@@ -2651,7 +2651,7 @@
     },
     {
       "rank": 190,
-      "movement": "+8",
+      "movement": "+9",
       "artist": "Young Multi",
       "points": 265,
       "appleMusic": 34,
@@ -2665,7 +2665,7 @@
     },
     {
       "rank": 191,
-      "movement": "+4",
+      "movement": "+2",
       "artist": "Buba Corelli",
       "points": 264,
       "appleMusic": 257,
@@ -2679,7 +2679,7 @@
     },
     {
       "rank": 192,
-      "movement": "-11",
+      "movement": "-8",
       "artist": "Oscar Maydon",
       "points": 264,
       "appleMusic": 69,
@@ -2693,7 +2693,7 @@
     },
     {
       "rank": 193,
-      "movement": "-8",
+      "movement": "-13",
       "artist": "Aitana",
       "points": 262,
       "appleMusic": 60,
@@ -2707,7 +2707,7 @@
     },
     {
       "rank": 194,
-      "movement": "+21",
+      "movement": "+22",
       "artist": "Chris Brown",
       "points": 261,
       "appleMusic": 203,
@@ -2721,7 +2721,7 @@
     },
     {
       "rank": 195,
-      "movement": "+2",
+      "movement": "+5",
       "artist": "MACAN",
       "points": 259,
       "appleMusic": 239,
@@ -2735,7 +2735,7 @@
     },
     {
       "rank": 196,
-      "movement": "+30",
+      "movement": "+29",
       "artist": "Radiohead",
       "points": 259,
       "appleMusic": 130,
@@ -2749,7 +2749,7 @@
     },
     {
       "rank": 197,
-      "movement": "+37",
+      "movement": "+40",
       "artist": "Eminem",
       "points": 258,
       "appleMusic": 55,
@@ -2763,7 +2763,7 @@
     },
     {
       "rank": 198,
-      "movement": "-18",
+      "movement": "-17",
       "artist": "Prince Swanny",
       "points": 258,
       "appleMusic": 219,
@@ -3100,20 +3100,6 @@
     {
       "rank": 222,
       "movement": "-",
-      "artist": "A2O",
-      "points": 229,
-      "appleMusic": 102,
-      "spotify": 28,
-      "itunes": 13,
-      "youtube": 82,
-      "shazam": 4,
-      "deezer": 0,
-      "topCountry": "South Korea",
-      "entries": 28
-    },
-    {
-      "rank": 223,
-      "movement": "-",
       "artist": "Zara Larsson",
       "points": 228,
       "appleMusic": 87,
@@ -3126,13 +3112,27 @@
       "entries": 49
     },
     {
+      "rank": 223,
+      "movement": "-",
+      "artist": "A2O",
+      "points": 228,
+      "appleMusic": 100,
+      "spotify": 28,
+      "itunes": 13,
+      "youtube": 82,
+      "shazam": 4,
+      "deezer": 0,
+      "topCountry": "South Korea",
+      "entries": 27
+    },
+    {
       "rank": 224,
       "movement": "-",
       "artist": "Elvis Presley",
       "points": 227,
       "appleMusic": 35,
       "spotify": 153,
-      "itunes": 37,
+      "itunes": 38,
       "youtube": 0,
       "shazam": 1,
       "deezer": 1,
@@ -3240,8 +3240,22 @@
     {
       "rank": 232,
       "movement": "+",
-      "artist": "Steve Lacy",
+      "artist": "Navai",
       "points": 218,
+      "appleMusic": 179,
+      "spotify": 13,
+      "itunes": 8,
+      "youtube": 0,
+      "shazam": 16,
+      "deezer": 1,
+      "topCountry": "Russia",
+      "entries": 22
+    },
+    {
+      "rank": 233,
+      "movement": "+",
+      "artist": "Steve Lacy",
+      "points": 217,
       "appleMusic": 80,
       "spotify": 106,
       "itunes": 3,
@@ -3250,20 +3264,6 @@
       "deezer": 7,
       "topCountry": "United States",
       "entries": 68
-    },
-    {
-      "rank": 233,
-      "movement": "+",
-      "artist": "Navai",
-      "points": 217,
-      "appleMusic": 178,
-      "spotify": 13,
-      "itunes": 8,
-      "youtube": 0,
-      "shazam": 16,
-      "deezer": 1,
-      "topCountry": "Russia",
-      "entries": 22
     },
     {
       "rank": 234,
@@ -3297,7 +3297,7 @@
       "rank": 236,
       "movement": "+",
       "artist": "U2",
-      "points": 217,
+      "points": 216,
       "appleMusic": 101,
       "spotify": 1,
       "itunes": 102,
@@ -3309,7 +3309,7 @@
     },
     {
       "rank": 237,
-      "movement": "-",
+      "movement": "+",
       "artist": "Pink Floyd",
       "points": 215,
       "appleMusic": 136,
@@ -3337,7 +3337,7 @@
     },
     {
       "rank": 239,
-      "movement": "+",
+      "movement": "=",
       "artist": "Rey Quinto",
       "points": 213,
       "appleMusic": 83,
@@ -3393,7 +3393,7 @@
     },
     {
       "rank": 243,
-      "movement": "-",
+      "movement": "=",
       "artist": "Damso",
       "points": 211,
       "appleMusic": 151,
@@ -3408,6 +3408,20 @@
     {
       "rank": 244,
       "movement": "+",
+      "artist": "Céline Dion",
+      "points": 211,
+      "appleMusic": 41,
+      "spotify": 43,
+      "itunes": 86,
+      "youtube": 0,
+      "shazam": 1,
+      "deezer": 40,
+      "topCountry": "France",
+      "entries": 71
+    },
+    {
+      "rank": 245,
+      "movement": "+",
       "artist": "Nirvana",
       "points": 211,
       "appleMusic": 95,
@@ -3420,7 +3434,7 @@
       "entries": 62
     },
     {
-      "rank": 245,
+      "rank": 246,
       "movement": "-",
       "artist": "Calle 24",
       "points": 210,
@@ -3432,20 +3446,6 @@
       "deezer": 2,
       "topCountry": "Mexico",
       "entries": 17
-    },
-    {
-      "rank": 246,
-      "movement": "+",
-      "artist": "Céline Dion",
-      "points": 210,
-      "appleMusic": 41,
-      "spotify": 43,
-      "itunes": 85,
-      "youtube": 0,
-      "shazam": 1,
-      "deezer": 40,
-      "topCountry": "France",
-      "entries": 71
     },
     {
       "rank": 247,
@@ -3464,20 +3464,6 @@
     {
       "rank": 248,
       "movement": "-",
-      "artist": "Hans Zimmer",
-      "points": 209,
-      "appleMusic": 105,
-      "spotify": 0,
-      "itunes": 99,
-      "youtube": 0,
-      "shazam": 0,
-      "deezer": 5,
-      "topCountry": "Netherlands",
-      "entries": 69
-    },
-    {
-      "rank": 249,
-      "movement": "-",
       "artist": "KPop Demon Hunters Cast",
       "points": 209,
       "appleMusic": 173,
@@ -3488,6 +3474,20 @@
       "deezer": 0,
       "topCountry": "New Zealand",
       "entries": 58
+    },
+    {
+      "rank": 249,
+      "movement": "-",
+      "artist": "Hans Zimmer",
+      "points": 209,
+      "appleMusic": 105,
+      "spotify": 0,
+      "itunes": 99,
+      "youtube": 0,
+      "shazam": 0,
+      "deezer": 5,
+      "topCountry": "Netherlands",
+      "entries": 69
     },
     {
       "rank": 250,
@@ -3631,6 +3631,20 @@
     },
     {
       "rank": 260,
+      "movement": "-",
+      "artist": "Cigarettes After Sex",
+      "points": 201,
+      "appleMusic": 109,
+      "spotify": 78,
+      "itunes": 12,
+      "youtube": 0,
+      "shazam": 1,
+      "deezer": 1,
+      "topCountry": "Saudi Arabia",
+      "entries": 71
+    },
+    {
+      "rank": 261,
       "movement": "+",
       "artist": "Gunna",
       "points": 200,
@@ -3642,20 +3656,6 @@
       "deezer": 2,
       "topCountry": "South Africa",
       "entries": 58
-    },
-    {
-      "rank": 261,
-      "movement": "-",
-      "artist": "Cigarettes After Sex",
-      "points": 200,
-      "appleMusic": 109,
-      "spotify": 78,
-      "itunes": 12,
-      "youtube": 0,
-      "shazam": 1,
-      "deezer": 1,
-      "topCountry": "Saudi Arabia",
-      "entries": 71
     },
     {
       "rank": 262,
@@ -3715,12 +3715,12 @@
     },
     {
       "rank": 266,
-      "movement": "=",
+      "movement": "+",
       "artist": "Beyoncé",
       "points": 195,
       "appleMusic": 99,
       "spotify": 24,
-      "itunes": 66,
+      "itunes": 65,
       "youtube": 0,
       "shazam": 2,
       "deezer": 4,
@@ -4093,7 +4093,7 @@
     },
     {
       "rank": 293,
-      "movement": "NEW",
+      "movement": "+",
       "artist": "Calvin Harris",
       "points": 172,
       "appleMusic": 23,
